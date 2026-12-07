@@ -55,11 +55,11 @@ export default function RootLayout({
         {/* Scale the whole page (px and rem alike) to the design width so the
             layout is identical on every PC screen or zoom level. Runs before
             paint to avoid a flash of the unscaled layout. */}
-        <script
+        {/* <script
           dangerouslySetInnerHTML={{
             __html: `(function(){var d=document.documentElement;function f(){var w=window.innerWidth;d.style.zoom=w>=${MIN_SCALE_WIDTH}?String(w/${DESIGN_WIDTH}):"";}f();addEventListener("resize",f);})();`,
           }}
-        />
+        /> */}
       </head>
       <body>
         <ThemeProvider defaultTheme="light">
