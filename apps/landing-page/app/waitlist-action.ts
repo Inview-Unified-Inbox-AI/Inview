@@ -83,8 +83,13 @@ export async function joinWaitlist(
   }
 
   const h = await headers();
-  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  if (rateLimited(ip)) {
+  const ip =
+    h.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    h.get("x-real-ip") ||
+    "unknown";
+  // Skip the limit in local dev: there is no proxy header, so every request
+  // shares the "unknown" bucket and testing the form locks you out.
+  if (process.env.NODE_ENV === "production" && rateLimited(ip)) {
     return {
       status: "error",
       message: "Too many attempts. Please wait a few minutes and try again.",

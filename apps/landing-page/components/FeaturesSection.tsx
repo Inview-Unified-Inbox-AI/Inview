@@ -19,7 +19,7 @@ const FeaturesSection = () => (
     <div className="mx-auto max-w-7xl px-5 sm:px-5">
       <SectionHeading
         eyebrow="Features"
-        title="Know what Inview can do for you"
+        title="See what’s waiting and what to do next."
         id="features-heading"
       />
 
