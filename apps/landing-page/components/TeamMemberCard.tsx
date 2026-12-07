@@ -26,7 +26,7 @@ const TeamMemberCard = ({
       <span className="text-md">{role}</span>
 
       <div className="flex items-center justify-center mt-3 gap-2">
-        <a href={linkedIn} target="non_blank">
+        <a href={linkedIn} target="_blank" rel="nooprefer">
           <img
             src={"https://img.icons8.com/color/96/linkedin.png"}
             alt="Linkedin"
@@ -34,7 +34,7 @@ const TeamMemberCard = ({
             height={20}
           />
         </a>
-        <a href={github} target="non_blank">
+        <a href={github} target="_blank" rel="nooprefer">
           <img
             src={"https://img.icons8.com/ios-filled/100/github.png"}
             alt="GitHub"
@@ -43,10 +43,10 @@ const TeamMemberCard = ({
           />
         </a>
         {portfolio && (
-          <a href={portfolio} target="non_blank">
+          <a href={portfolio} target="_blank" rel="nooprefer">
             <img
               src={"https://img.icons8.com/ios/100/internet--v1.png"}
-              alt="GitHub"
+              alt="Personal Porfolio"
               width={20}
               height={20}
             />
