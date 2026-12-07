@@ -10,6 +10,7 @@ import WaitlistSection from "@/components/WaitlistSection";
 import FaqSection from "@/components/FaqSection";
 import SiteFooter from "@/components/SiteFooter";
 import { getSignupCount } from "@/lib/waitlist-store";
+import TeamMemberSection from "@/components/TeamMembers";
 
 export default async function Home() {
   const signupCount = await getSignupCount();
@@ -26,6 +27,8 @@ export default async function Home() {
         <PricingSection />
         <WaitlistSection signupCount={signupCount} />
         <FaqSection />
+
+        <TeamMemberSection />
       </main>
       <SiteFooter />
     </div>
