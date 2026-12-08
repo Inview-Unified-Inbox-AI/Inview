@@ -3,7 +3,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import localFont from "next/font/local";
 import { ThemeProvider } from "@repo/ui/components/theme-provider";
 import { ThemeToggle } from "@repo/ui/components/theme-toggle";
-import "./globals.css";
+import "../globals.css";
 import { SidebarProvider, SidebarTrigger } from "@repo/ui/components/sidebar";
 import AppSidebar from "@repo/ui/components/app-sidebar";
 const jakarta = Plus_Jakarta_Sans({
@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
 });
 const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
+  src: "../fonts/GeistMonoVF.woff",
   variable: "--font-geist-mono",
 });
 
